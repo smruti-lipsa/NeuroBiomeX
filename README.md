@@ -83,4 +83,14 @@ This platform is intended for research and AI-assisted screening purposes only a
 
 # Authors
 
-Developed as a multimodal AI healthcare platform for neurodegenerative risk assessment and preventive digital health analytics.
+This project was developed by:
+
+- Manaswitha
+- Nischitha V
+- Smruti Lipsa Nanda
+- B Jayanthkumar
+
+### BioAI Hackathon Project
+
+NeuroBiomeX was developed during the National Bio-AI Hackathon & Bio Conclave as a multimodal explainable AI platform integrating microbiome intelligence, voice biomarkers, autonomic dysfunction indicators, inflammatory burden, and clinical metadata for early neurodegenerative risk assessment.
+
